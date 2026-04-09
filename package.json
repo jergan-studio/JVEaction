@@ -1,0 +1,8 @@
+{
+  "name": "jveaction",
+  "version": "1.0.0",
+  "main": "compiler.js",
+  "scripts": {
+    "start": "node compiler.js"
+  }
+}
