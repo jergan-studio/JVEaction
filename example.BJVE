@@ -1,0 +1,5 @@
+createButton id=myBtn text="Click Me"
+
+onClick myBtn {
+  alert "Hello from BJVE!"
+}
